@@ -1,0 +1,6 @@
+[submodule "app"]
+	path = app
+	url = https://github.com/HenriqueMAlves/guia-da-estetica-app.git
+[submodule "api"]
+	path = api
+	url = https://github.com/HenriqueMAlves/guia-da-estetica-api.git
